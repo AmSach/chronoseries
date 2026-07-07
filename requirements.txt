@@ -1,0 +1,2 @@
+# chronoseries has zero third-party dependencies.
+# Requires Python 3.8+.
